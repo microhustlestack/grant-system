@@ -1,5 +1,9 @@
 {
   "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": ["-y", "@jpisnice/shadcn-ui-mcp-server"]
+    },
     "magic": {
       "command": "npx",
       "args": ["-y", "@21st-dev/magic@latest"],
